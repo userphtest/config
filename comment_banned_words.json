@@ -1,0 +1,34 @@
+{
+  "version": 1,
+  "note": "Từ cấm bình luận BỔ SUNG cho bộ lọc gắn sẵn trong app (đã có: địt, lồn, cặc, đéo, đm, vcl, dit me...). Viết CÓ DẤU = chỉ khớp chữ có dấu. Viết KHÔNG DẤU = khớp cả khi user gõ có/không dấu -> CHỈ dùng khi bỏ dấu không trùng câu bình thường (vd KHÔNG dùng 'no hu' vì trùng 'nó hư', 'tai xiu' trùng 'tải xíu'). Một từ = khớp nguyên từ; nhiều từ = khớp cả cụm. Sửa danh sách thì TĂNG version.",
+  "groups": {
+    "tuc_tiu": [
+      "đụ má", "đụ mẹ", "đù má", "địt con mẹ", "con mẹ mày",
+      "clgt", "vclz", "dcmm"
+    ],
+    "xuc_pham": [
+      "đồ chó", "thằng chó", "con chó cái", "chó má", "đồ khốn", "khốn nạn", "thằng khốn",
+      "súc vật", "đồ súc sinh", "mất dạy", "óc chó", "óc lợn", "não lợn", "não tàn",
+      "ngu như bò", "ngu như chó", "ngu như lợn", "thằng ngu", "con ngu", "đồ ngu",
+      "đồ điên", "thằng thần kinh", "con đĩ", "đồ đĩ", "đĩ điếm", "câm mồm", "câm cái mồm",
+      "cút mẹ", "biến mẹ mày"
+    ],
+    "co_bac": [
+      "nhà cái", "cá cược", "cá độ", "ca do bong da", "tài xỉu",
+      "nổ hũ", "lô đề", "soi cầu", "bắn cá đổi thưởng", "game bài đổi thưởng",
+      "đánh bài online", "casino", "baccarat", "slot game", "kèo nhà cái",
+      "khuyến mãi nạp đầu", "nạp đầu tặng"
+    ],
+    "quang_cao_lua_dao": [
+      "kiếm tiền online", "kiem tien online", "việc nhẹ lương cao", "viec nhe luong cao",
+      "vay tiền nhanh", "vay tien nhanh", "vay online", "giải ngân nhanh",
+      "nhận code", "tặng code free", "inbox mình", "ib mình", "kết bạn zalo", "add zalo",
+      "liên hệ zalo", "lien he zalo", "telegram", "bán acc", "ban acc", "mua acc",
+      "cày view", "tăng follow", "tang follow"
+    ],
+    "tinh_duc": [
+      "sex", "phim sex", "phim sec", "chat sex", "jav", "xxx", "gái gọi",
+      "clip nóng", "ảnh nóng", "link 18"
+    ]
+  }
+}

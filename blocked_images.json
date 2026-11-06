@@ -1,5 +1,5 @@
 {
-  "version": 24,
+  "version": 25,
   "defaultMaxDistance": 10,
   "defaultRatioTolerance": 0.08,
   "anchors": ["top"],
@@ -28,7 +28,9 @@
       "id": "fanpage_screenshot_b",
       "dhash": "30fcc2fcde5e5a3b",
       "aspect": 1.5,
-      "note": "Anh chup fanpage (hang avatar + 2 nut xam) + footer chu do tren nen trang (800x1200), nam ngay duoi cover_website_notice. Nguong 1: ban 1.35 (fanpage_screenshot_red_footer) khop 0-1 bit o ~120 trang con tile nay 2-8 bit; khi lech <=2 bit no thang nho uu tien tile cao -> cat lo 0.2W va gay chuoi"
+      "tailDhash": "6b30707070707000",
+      "tailAspect": 0.14,
+      "note": "Anh chup fanpage (hang avatar + 2 nut xam) + footer chu do tren nen trang (800x1200), nam ngay duoi cover_website_notice. Nguong 1: ban 1.35 (fanpage_screenshot_red_footer) khop 0-1 bit o ~120 trang con tile nay 2-8 bit; khi lech <=2 bit no thang nho uu tien tile cao -> cat lo 0.2W va gay chuoi. tailDhash = dong footer chu (0.14W cuoi tile): ban KHONG footer (fanpage_screenshot_short) khop gan bang (2 vs 3 bit) ma doan duoi la dau truyen -> duoi lech ~27 bit -> chon short, khong lem bong thoai"
     },
     {
       "id": "fanpage_screenshot_short",

@@ -1,5 +1,5 @@
 {
-  "version": 25,
+  "version": 26,
   "defaultMaxDistance": 10,
   "defaultRatioTolerance": 0.08,
   "anchors": ["top"],
@@ -751,13 +751,7 @@
       "id": "orange_comic_boy_banner_head_w1200",
       "dhash": "a3c34343e36ca1a3",
       "aspect": 0.5183,
-      "note": "v23. Day lat 1 cua chong QC cat 2500px: 622px DAU cua banner cam vuong orange_comic_boy_site_banner_wide (nen cam don sac, khung trang 'truyen duoc cap nhat som nhat tai' + ten website + chang trai hoodie); 578px con lai nam o dau lat 2 (orange_comic_boy_banner_tail_splash_w1200). Chuoi quet mep duoi trang cuoi: head + silentquill -> an ca lat"
-    },
-    {
-      "id": "orange_comic_boy_banner_tail_splash_w1200",
-      "dhash": "e3820602a2a1aeaa",
-      "aspect": 0.4817,
-      "note": "v23. Dau lat 2 (1200x2500) cua chong QC cat 2500px: 578px DUOI cua banner cam vuong (chan chang trai + vung trang tri tia set/ngoi sao nen kem) [0,578); ben duoi la fanpage_screenshot_red_footer roi 300px dau cover_website_notice, phan con lai (599px) la lat 3 = trang cuoi chapter. Lat 3 ngan hon moi tile nen app ghep mep cap lat cuoi theo chieu tu tren xuong: tile nay + red_footer + (302px + lat 3 = cover_website_notice) -> an ca 2 lat"
+      "note": "v23. Day lat 1 cua chong QC cat 2500px: 622px DAU cua banner cam vuong orange_comic_boy_site_banner_wide (nen cam don sac, khung trang 'truyen duoc cap nhat som nhat tai' + ten website + chang trai hoodie); 578px con lai nam o dau lat 2 (v26: bo tile manh duoi tail_splash_w1200 - khop nham dau lat giua o anh rong khac -> lat giua bi an tron, mat dai cat noi chuoi len lat tren; luong ghep mep tu khop orange_comic_boy_site_banner_wide qua ranh gioi). Chuoi quet mep duoi trang cuoi: head + silentquill -> an ca lat"
     },
     {
       "id": "storyai_game_ad_imgur_w500",
